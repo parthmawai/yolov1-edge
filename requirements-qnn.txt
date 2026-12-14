@@ -1,0 +1,4 @@
+# Windows on Snapdragon. Use in a separate environment from plain onnxruntime.
+numpy>=1.26,<3
+opencv-python>=4.10,<5
+onnxruntime-qnn==1.22.0
